@@ -70,6 +70,41 @@ I'm an **Automation & Automotive Engineer** who loves bridging **hardware, micro
 
 ---
 
+### 🚀 Featured Project | Dự án nổi bật
+
+#### 🔧 MS_Tool_F: CAN / CAN-FD UDS Diagnostic Tool
+
+A multi-tab desktop application for automotive diagnostics and bench testing, built with Python and PyQt6 around Vector VN1640 hardware.  
+*Ứng dụng desktop nhiều tab phục vụ chẩn đoán ô tô và kiểm thử trên băng thử, viết bằng Python/PyQt6, dùng phần cứng Vector VN1640.*
+
+- 🩺 **UDS diagnostics (ISO 14229)** over CAN / CAN-FD via ISO-TP (ISO 15765-2)  
+  *Chẩn đoán UDS qua CAN/CAN-FD với ISO-TP.*
+- 📈 **Signal visualization** with synchronized pyqtgraph plots and crosshairs  
+  *Vẽ đồ thị tín hiệu đồng bộ nhiều khung, có crosshair.*
+- 🔑 **Security access** with automatic key injection through a key-calculator DLL  
+  *Tự động tính và gửi key Security Access qua DLL.*
+- 🧩 **LIN integration** and UDS test automation on the same platform  
+  *Tích hợp LIN và kiểm thử UDS tự động trên cùng nền tảng.*
+
+`Python` `PyQt6` `pyqtgraph` `CAN FD` `UDS` `ISO-TP` `Vector VN1640`
+
+> 📂 More projects | Xem thêm: [github.com/saggi72?tab=repositories](https://github.com/saggi72?tab=repositories)
+
+---
+
+### 🔭 Currently Working On | Đang thực hiện
+
+- 🔧 Building my own multi-channel **USB CAN / CAN FD interface** (STM32 FDCAN, isolated channels).  
+  *Tự thiết kế bộ giao tiếp CAN/CAN FD USB nhiều kênh, cách ly.*
+- 🧠 **TinyML Studio**: train models on PC and deploy to STM32/ESP32.  
+  *Huấn luyện mô hình trên PC và triển khai xuống MCU.*
+- 📐 Learning **KiCad** to design CAN hardware boards (STM32 + transceiver).  
+  *Học KiCad để thiết kế board phần cứng CAN.*
+- 🤖 Planning an in-house **pick-and-place (0201-capable)** machine.  
+  *Lên kế hoạch tự chế máy gắp đặt linh kiện hỗ trợ 0201.*
+
+---
+
 ### 📊 GitHub Overview | Tổng quan GitHub
 
 <p align="center">
@@ -90,6 +125,14 @@ I'm an **Automation & Automotive Engineer** who loves bridging **hardware, micro
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saggi72/saggi72/output/github-contribution-grid-snake.svg">
   <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/saggi72/saggi72/output/github-contribution-grid-snake.svg">
 </picture>
+
+---
+
+### 📫 Connect | Liên hệ
+
+[![GitHub](https://img.shields.io/badge/GitHub-saggi72-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saggi72)
+
+<!-- Add your email / LinkedIn / Facebook here -->
 
 ---
 
